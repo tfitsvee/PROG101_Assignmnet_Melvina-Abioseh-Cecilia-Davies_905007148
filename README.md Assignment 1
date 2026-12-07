@@ -1,0 +1,37 @@
+# Library Book Borrowing and Returning Management System
+
+## PROG101 Programming Logic Assignment
+
+**Student Name:** Melvina Abioseh Cecilia Davies
+
+**Student ID:** 905007148
+
+**Institution:** Limkokwing University of Technology
+
+## Project Description
+
+This project proposes a Library Book Borrowing and Returning Management System designed to improve how school libraries manage books and student borrowing activities.
+
+The system will allow students to search for books, check availability, borrow books, request extensions and receive due-date reminders.
+
+It will also help librarians manage book records, confirm returns, monitor overdue books and record damaged or missing books.
+
+## Main Features
+
+- Student registration and login
+- Book search by title, author and category
+- Age verification and book restrictions
+- Maximum of two books per student
+- Borrowing duration based on page count
+- Book extension requests
+- Return confirmation by the librarian
+- Overdue monitoring and notifications
+- Librarian dashboard and book management
+
+## Project Purpose
+
+The purpose of this project is to apply programming logic concepts to a real-world problem affecting school libraries in Sierra Leone.
+
+## Project Type
+
+Logical design only. No source code is included.
